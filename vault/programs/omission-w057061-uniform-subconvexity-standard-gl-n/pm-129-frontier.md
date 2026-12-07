@@ -4,7 +4,7 @@ type: step
 program: "omission-w057061-uniform-subconvexity-standard-gl-n"
 title: "Map barriers, subcases & attack frontier for Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/omission-w057061-uniform-subconvexity-standard-
 tags:
   - agihome/step
   - agihome/program/omission-w057061-uniform-subconvexity-standard-gl-n
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)
 
-Program: [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/index|Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/index|Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 
