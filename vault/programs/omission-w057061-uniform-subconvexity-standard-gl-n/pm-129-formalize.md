@@ -6,7 +6,7 @@ title: "Formalize Uniform Subconvexity for Standard Automorphic L-Functions on G
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/omission-w057061-uniform-subconvexity-standard-gl-n/#step-pm-129-formalize"

@@ -26,7 +26,8 @@ For every integer n≥1 and every number field F, there exist constants δ(n,F)>
 ## Steps
 
 - [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/pm-129-formalize|Formalize Uniform Subconvexity for Standard Automorphic L-Functions on GL(n) in Lean 4]] `verified` · w20
-- [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/pm-129-frontier|Map barriers, subcases & attack frontier for Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)]] `open` · w30
+- [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/pm-129-frontier|Map barriers, subcases & attack frontier for Uniform Subconvexity for Standard Automorphic L-Functions on GL(n)]] `verified` · w30
+- [[programs/omission-w057061-uniform-subconvexity-standard-gl-n/task_896df13c3ef9d335|Quantify allowable losses in hybrid subconvexity gluing]] `verified` · w10
 
 <!-- agihome:end -->
 
